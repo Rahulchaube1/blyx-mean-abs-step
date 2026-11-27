@@ -1,0 +1,12 @@
+{
+  "mean_abs_step": {
+    "prefix": "mean_abs_step",
+    "body": "mean_abs_step(${1:samples})",
+    "description": "Mean Abs Step \u00b7 Measure average absolute change between successive readings, yielding zero for a series with fewer than two observations."
+  },
+  "Import mean_abs_step": {
+    "prefix": "use_mean_abs_step",
+    "body": "use vendor::mean_abs_step::mean_abs_step;",
+    "description": "Import the installed Mean Abs Step module"
+  }
+}
