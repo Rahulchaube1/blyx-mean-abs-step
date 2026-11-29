@@ -6,6 +6,9 @@ Measure average absolute change between successive readings, yielding zero for a
 
 Scientific and numerical methods · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-mean-abs-step](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-mean-abs-step.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-mean-abs-step)
+
 ## Function
 
 ```blyx
